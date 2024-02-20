@@ -1,1 +1,1 @@
-Welcome to the Openconext-Access wiki!
+Welcome to the Openconext-Invite wiki!
